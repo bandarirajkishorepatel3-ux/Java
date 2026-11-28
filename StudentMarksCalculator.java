@@ -1,5 +1,5 @@
 import java.util.Scanner;;
-public class main3 {
+public class StudentMarksCalculator {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         System.out.println("enter maths score =");

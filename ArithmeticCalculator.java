@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class main2 {
+public class ArithmeticCalculator {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter num:");
